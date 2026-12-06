@@ -4,11 +4,11 @@
 
 # Ductile AI: AnnE takes over the work done by hand
 
-**Orders typed into three systems. Invoices chased every Monday. A month-end report rebuilt from exports nobody trusts.** Describe that work to AnnE in plain words. She plans it across the apps the business already runs and shows it working on sample data. From then on it runs the same way every time, with a record of each run and a person's yes before anything that sends, pays or deletes.
+**Orders typed into three systems. Invoices chased every Monday. A month-end report rebuilt from exports nobody trusts.** Describe that work to AnnE in plain words. She plans it across popular apps the business already runs and shows it working on sample data. From then on it runs the same way every time, with a record of each run and a person's yes before anything that sends, pays or deletes.
 
 No developer, no code editor, no code. If you can brief a new colleague, you can set this up. It fits a one-person shop, a finance team or a whole enterprise, in Ductile AI's cloud or inside your own network.
 
-**[ductileai.com](https://www.ductileai.com)** · **[the apps it works with](https://www.ductileai.com/product/apps/)** · **[for consultants](https://www.ductileai.com/solutions/consultants/)** · **[the story, with examples and sample forms](https://github.com/ductileai/story)**
+**[ductileai.com](https://www.ductileai.com)** · **[popular apps it works with](https://www.ductileai.com/product/apps/)** · **[for consultants](https://www.ductileai.com/solutions/consultants/)** · **[the story, with examples and sample forms](https://github.com/ductileai/story)**
 
 ---
 
@@ -28,7 +28,7 @@ No developer, no code editor, no code. If you can brief a new colleague, you can
 
 | Built in | What it does for the work |
 |---|---|
-| **The apps already in use** | Work moves between the apps the business already runs, and its own databases and files. Examples: Salesforce, HubSpot, Stripe, Shopify, QuickBooks, Xero, NetSuite, Snowflake, Google Workspace, Microsoft Teams, Slack, Zoom, Zendesk, Jira and ServiceNow. The [apps page](https://www.ductileai.com/product/apps/) lists them all. |
+| **Popular apps already in use** | Work moves between popular apps the business already runs, and its own databases and files. Examples: Salesforce, HubSpot, Stripe, Shopify, QuickBooks, Xero, NetSuite, Snowflake, Google Workspace, Microsoft Teams, Slack, Zoom, Zendesk, Jira and ServiceNow. The [apps page](https://www.ductileai.com/product/apps/) lists them all. |
 | **Ready-made steps** | Read a record, create one, update it, send a message, move a file. Where an app's maker publishes its API, a step can also call any operation of that API. |
 | **More on the way** | An app not listed yet can still be reached: through the general-purpose REST, SOAP, GraphQL and database steps, or through steps AnnE writes from the app's published API. |
 | **AI where judgement is needed** | Reading an email, sorting a request, summarising a thread, drafting a reply. Every other step is fixed and does the same thing on every run. |
